@@ -9,3 +9,5 @@ bin/
 *.class
 logs
 bin
+config.bat
+node_modules
